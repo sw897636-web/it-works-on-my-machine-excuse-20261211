@@ -8,9 +8,9 @@ An entry for the [It Works on My Machine: One Line Excuse](https://make.fun/boun
 
 ## The line
 
-> my laptop's cache was still warm from 9 a.m. and Priya watched it pass at 10:12
+> Priya clicked twice at 10:12 and my 9 a.m. cache was still warm enough to lie for me
 
-One line, 79 characters. It reads as the clause right after "it works on my machine": a single cause (the warm cache on the one laptop), a mundane timestamp (9 a.m.), and a named witness (Priya, who saw it pass at 10:12). One specific confession, no hedge list, no second sentence.
+One line, 84 characters. It reads as the clause right after "it works on my machine": a single cause (the warm 9 a.m. cache), a named witness whose double-click made it pass (Priya, 10:12), and the twist that the cache lied for me — green here, red everywhere else. One specific confession, no hedge list, no second sentence.
 
 ## How it works
 
